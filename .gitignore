@@ -1,0 +1,27 @@
+node_modules
+dist
+*.tsbuildinfo
+.codex
+.DS_Store
+gpt.3pro.md
+QWEN.md
+BRIEF.md
+playwright-report/
+test-results/
+artifacts-*.png
+# Local assistant instructions and tooling
+AGENTS.md
+.agents/
+skills-lock.json
+.playwright-mcp/
+audit/
+
+# Private local configuration
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.key
+*.pem
+.npmrc

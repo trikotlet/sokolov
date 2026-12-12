@@ -1,0 +1,212 @@
+html[data-theme="light"] .projects-to-top {
+  border-color: #d3dce9;
+  background:
+    radial-gradient(120% 120% at 0% 0%, rgba(124, 153, 194, 0.14), transparent 52%),
+    radial-gradient(120% 120% at 100% 100%, rgba(201, 213, 229, 0.18), transparent 58%),
+    linear-gradient(168deg, #fbfdff, #f2f6fb);
+  color: #1f2630;
+}
+
+html[data-theme="light"] .projects-to-top:hover {
+  color: #121821;
+}
+
+html[data-theme="light"] .project-expanded {
+  background: linear-gradient(168deg, #fbfdff, #f2f6fb);
+  color: #1f2630;
+}
+
+html[data-theme="light"] .project-summary,
+html[data-theme="light"] .project-subtitle {
+  color: #435063;
+}
+
+html[data-theme="light"] .project-expanded-content h2 {
+  color: #1f2630;
+}
+
+.projects-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: min(100%, 1330px);
+  margin: 0 auto;
+}
+
+.projects-expanded {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.projects-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.projects-to-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 32px;
+  border: 1px solid #2b3340;
+  border-radius: 14px;
+  background:
+    radial-gradient(120% 120% at 0% 0%, rgba(52, 80, 114, 0.18), transparent 52%),
+    radial-gradient(120% 120% at 100% 100%, rgba(64, 72, 84, 0.16), transparent 56%), #13161b;
+  color: #e6eaef;
+  font-size: clamp(26px, 3vw, 34px);
+  font-family: var(--font-accent);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-align: left;
+  cursor: pointer;
+}
+
+.projects-to-top:hover {
+  color: #f2f6fb;
+}
+
+.projects-to-call {
+  text-decoration: none;
+}
+
+.projects-to-top .arrow-icon {
+  width: clamp(42px, 5vw, 72px);
+  height: clamp(42px, 5vw, 72px);
+}
+
+.project-expanded {
+  padding: clamp(22px, 2.6vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  scroll-margin-top: 16px;
+  background:
+    radial-gradient(120% 80% at 0% 0%, rgba(52, 80, 114, 0.18), transparent 45%),
+    radial-gradient(80% 60% at 100% 100%, rgba(58, 46, 31, 0.15), transparent 50%), #121314;
+}
+
+.project-expanded:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-expanded-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.project-expanded-content h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  line-height: 1.08;
+  font-family: var(--font-accent);
+  letter-spacing: -0.01em;
+}
+
+.project-subtitle {
+  font-size: clamp(18px, 2.1vw, 26px);
+  color: #d4d9df;
+  max-width: 960px;
+  line-height: 1.25;
+}
+
+.project-summary {
+  font-family: "PT Sans", sans-serif;
+  color: #aeb4bc;
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 1000px;
+}
+
+.project-expanded .cta {
+  max-width: 280px;
+}
+
+.project-tech-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.project-tech-cloud .project-tag:first-child {
+  background: #161719;
+  border-color: #2d3032;
+  color: #b6babf;
+}
+
+html[data-theme="light"] .project-tech-cloud .project-tag:first-child {
+  background: #f3f7fc;
+  border-color: #c5cfdd;
+  color: #4d5a6d;
+}
+
+@media (max-width: 1100px) {
+  .projects-to-top {
+    padding: 18px 20px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  .project-expanded {
+    padding: 14px 12px;
+  }
+
+  .projects-expanded {
+    gap: 14px;
+  }
+
+  .project-expanded-content {
+    gap: 12px;
+  }
+
+  .project-expanded-content h2 {
+    font-size: 26px;
+    line-height: 1.05;
+  }
+
+  .project-summary {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .project-tech-cloud {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 520px) {
+  .project-expanded {
+    padding: 12px 10px;
+  }
+
+  .projects-expanded {
+    gap: 12px;
+  }
+
+  .project-expanded-content {
+    gap: 10px;
+  }
+
+  .project-expanded-content h2 {
+    font-size: 22px;
+  }
+
+  .project-summary {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .projects-to-top {
+    font-size: 21px;
+  }
+}

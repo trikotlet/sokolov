@@ -1,0 +1,106 @@
+.artifact-dialog__content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.artifact-dialog__media-shell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: clamp(180px, 100vh - 320px, 568px);
+  padding: 8px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.artifact-dialog__media {
+  width: 100%;
+  max-height: clamp(164px, 100vh - 336px, 552px);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  object-fit: contain;
+  background: #101214;
+}
+
+.artifact-dialog__nav-button {
+  min-width: 108px;
+}
+
+.artifact-dialog__thumbs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.artifact-dialog__thumb {
+  appearance: none;
+  width: 112px;
+  height: 72px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #121416;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+  opacity: 0.72;
+}
+
+.artifact-dialog__thumb:hover,
+.artifact-dialog__thumb:focus-visible {
+  border-color: #4a5563;
+  transform: translateY(-1px);
+  opacity: 1;
+}
+
+.artifact-dialog__thumb.is-active {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  border-color: #6a7685;
+  opacity: 1;
+}
+
+.artifact-dialog__thumb img,
+.artifact-dialog__thumb-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+.artifact-dialog__thumb-fallback {
+  color: #cfd5dc;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 760px) {
+  .artifact-dialog__media-shell {
+    min-height: 0;
+    padding: 0;
+  }
+
+  .artifact-dialog__media {
+    max-height: 40dvh;
+  }
+
+  .artifact-dialog__thumb {
+    width: calc((100% - 20px) / 3);
+    height: auto;
+    aspect-ratio: 1.55;
+  }
+
+  .artifact-dialog__nav-button {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+  }
+}

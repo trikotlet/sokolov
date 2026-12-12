@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var cookies = [];
+        try {
+          cookies = document.cookie.split(";").map(function (cookie) {
+            return cookie.trim();
+          });
+        } catch (error) {
+          // Use the default theme and language when cookies are unavailable.
+        }
+        var theme = cookies.find(function (cookie) {
+          return cookie.startsWith("portfolio-theme=");
+        });
+        document.documentElement.setAttribute("data-theme", theme === "portfolio-theme=light" ? "light" : "dark");
+        var language = cookies.find(function (cookie) {
+          return cookie.startsWith("portfolio-language=");
+        });
+        if (language === "portfolio-language=ru" || language === "portfolio-language=en") {
+          document.documentElement.setAttribute("lang", language.slice("portfolio-language=".length));
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфолио Романа Соколова. Управление цифровыми B2B-проектами в кибербезопасности, аналитике и операционных продуктах."
+    />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="theme-color" content="#0e0f10" />
+    <meta property="og:title" content="Roman Sokolov - Portfolio" />
+    <meta
+      property="og:description"
+      content="Портфолио Романа Соколова. Управление цифровыми B2B-проектами в кибербезопасности, аналитике и операционных продуктах."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Roman Sokolov Portfolio" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content="https://sokolovroman.ru/" />
+    <meta property="og:image" content="https://sokolovroman.ru/hero.svg" />
+    <meta property="og:image:alt" content="Roman Sokolov portfolio preview" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Roman Sokolov - Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Портфолио Романа Соколова. Управление цифровыми B2B-проектами в кибербезопасности, аналитике и операционных продуктах."
+    />
+    <meta name="twitter:image" content="https://sokolovroman.ru/hero.svg" />
+    <link rel="canonical" href="https://sokolovroman.ru/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400;0,500;1,400&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Roman Sokolov - Portfolio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
